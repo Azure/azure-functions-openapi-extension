@@ -109,7 +109,7 @@ You have got an Azure API Management integrated with Azure Functions that implem
 
 [docs v1 support]: azure-functions-v1-support.md
 [docs apim]: integrate-with-apim.md
-[docs powerplatform]: integrate-with-powerplatform.md
+[docs powerplatform]: integrate-with-power-platform.md
 
 [az account free]: https://azure.microsoft.com/free/?WT.mc_id=dotnet-0000-juyoo
 
