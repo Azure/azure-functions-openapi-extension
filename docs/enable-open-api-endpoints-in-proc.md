@@ -221,7 +221,7 @@ You have got an Azure Functions app with OpenAPI metadata enabled. In the next a
 [docs out-of-proc]: ./openapi-out-of-proc.md
 [docs v1 support]: azure-functions-v1-support.md
 [docs apim]: integrate-with-apim.md
-[docs powerplatform]: integrate-with-powerplatform.md
+[docs powerplatform]: integrate-with-power-platform.md
 
 [dotnet sdk]: https://dotnet.microsoft.com/download/dotnet-core/6.0?WT.mc_id=dotnet-0000-juyoo
 

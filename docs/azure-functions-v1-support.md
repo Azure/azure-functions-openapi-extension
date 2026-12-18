@@ -159,7 +159,7 @@ You have got an Azure Functions app with OpenAPI metadata enabled. In the next a
 [image-10]: images/image-10.png
 
 [docs apim]: integrate-with-apim.md
-[docs powerplatform]: integrate-with-powerplatform.md
+[docs powerplatform]: integrate-with-power-platform.md
 
 [dotnet core sdk]: https://dotnet.microsoft.com/download/dotnet-core/3.1?WT.mc_id=dotnet-0000-juyoo
 
